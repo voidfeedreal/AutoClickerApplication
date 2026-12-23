@@ -9,10 +9,10 @@ A small auto clicker for Windows.
 ## Build
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\build.ps1
+powershell -ExecutionPolicy Bypass -File .\AutoClicker\build.ps1
 ```
 
-This creates `AutoClicker.exe` using the C# compiler included with Windows.
+This creates `AutoClicker\AutoClicker.exe` using the C# compiler included with Windows.
 
 ## Use
 
