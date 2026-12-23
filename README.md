@@ -4,7 +4,7 @@ A small auto clicker for Windows.
 
 ## Download
 
-**[Download AutoClicker.zip](https://github.com/voidfeedreal/AutoClickerApplication/raw/main/AutoClicker.zip)**, extract it, then open the `AutoClicker` folder and run `AutoClicker.exe`.
+**[Download AutoClicker.zip](https://github.com/voidfeedreal/AutoClickerApplication/raw/main/AutoClicker.zip)**, extract it, then double-click **Start Auto Clicker**.
 
 ## Build
 
